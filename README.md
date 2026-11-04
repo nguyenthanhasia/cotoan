@@ -73,3 +73,18 @@ The recorded checks include 41 unit tests, 600 move-set comparisons, 70 GDL stat
 These checks measure conformance, not playing strength, educational effectiveness or complete game-tree coverage. The GDL evaluator handles the emitted subset through clingo; it is not an independent GGP competition runtime. Small MCTS and alpha-beta calls demonstrate interface usability only.
 
 The diagnostics illustrate why action identity, time and configuration matter. Arithmetic witnesses can duplicate a single board transition. Omitting remaining time can merge states with different terminal continuations. Changing score settings can change the outcome of the same board and ply. The time-awareness diagnostic applies the established principle described by [Pardo et al., ICML 2018](https://proceedings.mlr.press/v80/pardo18a.html).
+
+## Citation
+
+If you use CoToan in your research, please cite the following paper:
+
+```bibtex
+@article{nguyen2026cotoan,
+  title={CoToan: Executable Rules and a Representation Contract for Reproducible Game AI Evaluation},
+  author={Nguyen, Ha-Thanh},
+  journal={arXiv preprint arXiv:2610.39353},
+  year={2026},
+  doi={10.48550/arXiv.2610.39353},
+  url={https://arxiv.org/abs/2610.39353}
+}
+```
