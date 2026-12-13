@@ -6,6 +6,8 @@ Release candidate 0.3.0. Configuration family: cotoan-v2.
 
 CoToan provides executable rules, a GDL-I description, an OpenSpiel adapter, reusable fixtures and conformance tests. It is a research software artifact, not an officially certified game standard. This repository is independent of the manuscript and contains no paper sources, paper PDFs or manuscript-build scripts.
 
+A browser-based implementation of the cotoan-v2 rules is available at [cotoan.github.io](https://cotoan.github.io/en/).
+
 ## Quick start
 
 Use Python 3.10 or later in a fresh virtual environment. From the repository root:
